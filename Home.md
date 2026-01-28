@@ -7,8 +7,6 @@ Welcome to the Unity-Tools wiki!
 
 ## Unreal
 
-## Unigine
-
 ## Blender
 
 ## Krita
