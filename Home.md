@@ -21,3 +21,4 @@ Welcome to the Unity-Tools wiki!
 ## 資料庫
 單位
 UUID BINARY(16)
+python databast dynamic insert key and value 
