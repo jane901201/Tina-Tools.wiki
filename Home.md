@@ -20,3 +20,7 @@ https://www.youtube.com/watch?v=XqX5wh4YeRw
 單位
 UUID BINARY(16)
 python databast dynamic insert key and value 
+
+sql = "UPDATE table SET col1=%s, col2=%s WHERE id=%s" %s後來在填入值
+values = (10, 20, "A001")
+cursor.execute(sql, values)
