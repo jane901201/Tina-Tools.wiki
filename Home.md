@@ -36,5 +36,10 @@ Get-ChildItem | Sort-Object LastWriteTime | Format-Table
 
 ## CMake
 cmake -S . -B build -DCMAKE_PREFIX_PATH="C:/libs/xerces-3.3.0"
+
 cmake -S . -B build -DLIBCITYGML_USE_GDAL=OFF
+
+cmake --build build --config Debug
+
+echo $LASTEXITCODE
 
