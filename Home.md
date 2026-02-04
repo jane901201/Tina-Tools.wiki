@@ -33,3 +33,7 @@ https://blog.miniasp.com/post/2023/10/29/git-worktree-manage-multiple-working-di
 clear
 
 Get-ChildItem | Sort-Object LastWriteTime | Format-Table
+
+## CMake
+cmake -S . -B build -DCMAKE_PREFIX_PATH="C:/libs/xerces-3.3.0"
+
