@@ -28,3 +28,6 @@ values = (10, 20, "A001")
 cursor.execute(sql, values)
 
 https://blog.miniasp.com/post/2023/10/29/git-worktree-manage-multiple-working-directories
+
+## PowerShell
+clear
