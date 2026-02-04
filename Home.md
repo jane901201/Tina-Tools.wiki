@@ -31,3 +31,5 @@ https://blog.miniasp.com/post/2023/10/29/git-worktree-manage-multiple-working-di
 
 ## PowerShell
 clear
+
+Get-ChildItem | Sort-Object LastWriteTime | Format-Table
