@@ -35,6 +35,9 @@ clear
 Get-ChildItem | Sort-Object LastWriteTime | Format-Table
 
 ## CMake
+C:\Users\User\Documents\libranies\xerces-c-3.3.0\out\build\x64-Debug
+cmake_install可以裝環境在電腦裡
+
 cmake -S . -B build -DCMAKE_PREFIX_PATH="C:/libs/xerces-3.3.0"
 
 cmake -S . -B build -DLIBCITYGML_USE_GDAL=OFF
@@ -43,4 +46,7 @@ cmake --build build --config Debug
 
 echo $LASTEXITCODE
 
+設定環境找位置/關不需要的參數
 -DCMAKE_PREFIX_PATH=C:/libs/xerces-3.3.0 -DLIBCITYGML_USE_GDAL=OFF
+
+CMakeLists 是用來設定環境的，
