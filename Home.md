@@ -35,6 +35,8 @@ clear
 
 Get-ChildItem | Sort-Object LastWriteTime | Format-Table
 
+where.exe
+
 ## CMake
 C:\Users\User\Documents\libranies\xerces-c-3.3.0\out\build\x64-Debug
 cmake_install可以裝環境在電腦裡
