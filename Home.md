@@ -55,3 +55,5 @@ echo $LASTEXITCODE
 CMakeLists 是用來設定環境的，
 
 ./vcpkg
+
+<img width="404" height="309" alt="image" src="https://github.com/user-attachments/assets/a5348c5e-f609-4831-a9d5-0d7e539c8a26" />
