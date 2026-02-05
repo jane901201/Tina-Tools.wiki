@@ -53,3 +53,5 @@ echo $LASTEXITCODE
 -DCMAKE_PREFIX_PATH=C:/libs/xerces-3.3.0 -DLIBCITYGML_USE_GDAL=OFF
 
 CMakeLists 是用來設定環境的，
+
+./vcpkg
