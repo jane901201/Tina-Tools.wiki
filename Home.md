@@ -35,6 +35,8 @@ clear
 
 Get-ChildItem | Sort-Object LastWriteTime | Format-Table
 
+Select-String -Path "E:\VS\libcitygml-2.5.3\data\xxx.xml" -Pattern 'gml:id=xxx""' -Context 1,2000
+
 where.exe
 
 ## CMake
