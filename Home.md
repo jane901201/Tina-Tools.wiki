@@ -55,6 +55,8 @@ cmake -S . -B build -DLIBCITYGML_USE_GDAL=OFF
 
 cmake --build build --config Debug
 
+cl /EHsc test.cpp
+
 echo $LASTEXITCODE
 
 設定環境找位置/關不需要的參數
