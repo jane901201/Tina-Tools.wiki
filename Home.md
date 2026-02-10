@@ -70,6 +70,11 @@ CMakeLists 是用來設定環境的，
 
 ./vcpkg list
 
+## .git
+worktree
+
+submodule
+
 ## 其他
 .lib
 
