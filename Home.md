@@ -66,6 +66,11 @@ CMakeLists 是用來設定環境的，
 
 ./vcpkg
 
+git clone https://github.com/Microsoft/vcpkg.git
+cd vcpkg
+./bootstrap-vcpkg.sh  # ./bootstrap-vcpkg.bat for Windows
+./vcpkg integrate install
+
 <img width="404" height="309" alt="image" src="https://github.com/user-attachments/assets/a5348c5e-f609-4831-a9d5-0d7e539c8a26" />
 
 ./vcpkg list
