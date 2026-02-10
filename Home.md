@@ -80,6 +80,9 @@ worktree
 
 submodule
 
+## C++
+C++不能有兩個 main
+
 ## 其他
 .lib
 
