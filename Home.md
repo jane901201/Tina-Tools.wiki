@@ -72,4 +72,7 @@ CMakeLists 是用來設定環境的，
 
 ## 其他
 .lib
+
 .dll
+
+.pdb
