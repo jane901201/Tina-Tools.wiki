@@ -101,6 +101,9 @@ C++不能有兩個 main
 ## 其他
 .lib
 
+### bin
+bin 是 binary 的縮寫，基本上用來放 .dll 或 .ypd 等等的組合語言檔案
+
 .dll
 
 .pdb
