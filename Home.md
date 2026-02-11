@@ -113,6 +113,8 @@ submodule
 ## C++
 C++不能有兩個 main
 
+.hpp .h .cc .cpp
+
 ## 其他
 .lib
 
