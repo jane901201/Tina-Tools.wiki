@@ -84,6 +84,8 @@ CMakeLists 是用來設定環境的，
 ## vcpkg
 ./vcpkg
 
+https://blog.csdn.net/weixin_74027669/article/details/139796202
+
 ### update
 git pull
 
