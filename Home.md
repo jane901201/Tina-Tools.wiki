@@ -79,7 +79,18 @@ echo $LASTEXITCODE
 
 CMakeLists 是用來設定環境的，
 
+## vcpkg
 ./vcpkg
+
+### update
+git pull
+
+.\bootstrap-vcpkg.bat
+
+.\vcpkg version
+
+.\vcpkg upgrade --no-dry-run
+
 
 git clone https://github.com/Microsoft/vcpkg.git
 cd vcpkg
