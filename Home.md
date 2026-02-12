@@ -73,6 +73,8 @@ cmake -S . -B build -DLIBCITYGML_USE_GDAL=OFF
 
 cmake --build build --config Debug
 
+用 VS 開的 cmake 不能隨意複製開啟，會壞掉
+
 cl /EHsc test.cpp
 
 echo $LASTEXITCODE
