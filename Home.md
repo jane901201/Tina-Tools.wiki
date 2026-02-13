@@ -20,6 +20,7 @@ https://www.youtube.com/watch?v=XqX5wh4YeRw
 ## Codex
 @: 可以叫檔案
 test\citygmltest.cpp:62
+/skill 顯示目前的 skill
 
 ## DirectX12
 // Vertex buffer の中身（GPUメモリ）
