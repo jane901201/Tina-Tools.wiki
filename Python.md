@@ -6,3 +6,5 @@ C:\Users\YourName\AppData\Local\Programs\Python\Python311\Scripts\
 __init__.py
 
 .pyd
+
+def mean(values: list[float]) -> float | None:
