@@ -75,6 +75,8 @@ cmake --build build --config Debug
 
 用 VS 開的 cmake 不能隨意複製開啟，會壞掉
 
+Cmake 的內容還是要先 build 成 vs 版，然後拿出 build 出來的 .dll 檔才能運作
+
 cl /EHsc test.cpp
 
 echo $LASTEXITCODE
