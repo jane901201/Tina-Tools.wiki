@@ -10,3 +10,6 @@ https://ithelp.ithome.com.tw/m/articles/10213866
 
 Visual Studio 設定外部 lib 的方式
 https://www.youtube.com/watch?v=spvEwgomjeM&t=311s
+
+靜態程式庫與動態程式庫
+https://domiyanyue.medium.com/c-development-tutorial-4-static-and-dynamic-libraries-7b537656163e
