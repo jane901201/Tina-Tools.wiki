@@ -4,7 +4,7 @@ C++不能有兩個 main
 
 https://github.com/yhirose/cpp-httplib
 
-std::auto_ptr std::unique_ptr
+std::auto_ptr std::unique_ptr ::shared_ptr
 
 https://ithelp.ithome.com.tw/m/articles/10213866
 
