@@ -13,3 +13,6 @@ https://www.youtube.com/watch?v=spvEwgomjeM&t=311s
 
 靜態程式庫與動態程式庫
 https://domiyanyue.medium.com/c-development-tutorial-4-static-and-dynamic-libraries-7b537656163e
+
+Visual Studio 環境設定
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.44.35112\x64\Microsoft.VC143.CRT
