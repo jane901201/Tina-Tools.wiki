@@ -5,6 +5,7 @@ C++不能有兩個 main
 https://github.com/yhirose/cpp-httplib
 
 std::auto_ptr std::unique_ptr ::shared_ptr
+https://www.geeksforgeeks.org/cpp/auto_ptr-unique_ptr-shared_ptr-weak_ptr-in-cpp/
 
 https://ithelp.ithome.com.tw/m/articles/10213866
 
