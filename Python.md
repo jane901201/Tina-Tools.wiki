@@ -7,4 +7,4 @@ __init__.py
 
 .pyd
 
-def mean(values: list[float]) -> float | None:
+def mean(values: list[float]) -> float | None:  戻り値は float または None
