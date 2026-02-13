@@ -21,3 +21,5 @@ C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.44.35112
 static_cast
 https://www.geeksforgeeks.org/cpp/static_cast-in-cpp/
 
+unsigned 儲存大於或等於 0 的非負整數
+
