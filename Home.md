@@ -86,6 +86,20 @@ echo $LASTEXITCODE
 
 CMakeLists 是用來設定環境的，
 
+cd /d C:\Users\User\Documents\libranies\libcitygml-2.5.3
+rmdir /s /q out\build_C\x64-Release
+
+cmake -S . -B out\build_C\x64-Release -G Ninja ^
+  -DCMAKE_BUILD_TYPE=Release ^
+  -DBUILD_SHARED_LIBS=ON ^
+  -DCMAKE_TOOLCHAIN_FILE=C:\vcpkg\scripts\buildsystems\vcpkg.cmake ^
+  -DLIBCITYGML_USE_GDAL=OFF ^
+  -DCMAKE_INSTALL_PREFIX=%cd%\out\install_C\x64-Release
+
+cmake --build out\build_C\x64-Release
+cmake --install out\build_C\x64-Release
+
+
 ## vcpkg
 ./vcpkg
 
