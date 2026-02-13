@@ -99,6 +99,11 @@ cmake -S . -B out\build_C\x64-Release -G Ninja ^
 cmake --build out\build_C\x64-Release
 cmake --install out\build_C\x64-Release
 
+  cmake -S . -B build-vs2022 -G "Visual Studio 17 2022" -A x64 -T v143 `
+    -DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake `
+    -DLIBCITYGML_DYNAMIC=ON -DLIBCITYGML_USE_GDAL=OFF
+
+  cmake --build build-vs2022 --config Release --target citygml
 
 ## vcpkg
 ./vcpkg
