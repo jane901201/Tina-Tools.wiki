@@ -17,3 +17,7 @@ https://domiyanyue.medium.com/c-development-tutorial-4-static-and-dynamic-librar
 
 Visual Studio 環境設定
 C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.44.35112\x64\Microsoft.VC143.CRT
+
+static_cast
+https://www.geeksforgeeks.org/cpp/static_cast-in-cpp/
+
