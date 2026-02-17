@@ -24,6 +24,8 @@ https://www.geeksforgeeks.org/cpp/static_cast-in-cpp/
 unsigned 儲存大於或等於 0 的非負整數
 
 ## 環境安裝
+先裝 msys2
+https://www.msys2.org/
 
 先裝 cmake
 
