@@ -81,6 +81,10 @@ cmake --install out\build_C\x64-Release
 
   cmake --build build-vs2022 --config Release --target citygml
 
+CMakeSettings.json
+用來設定各種 bin 跟環境的
+
+
 ## vcpkg
 ./vcpkg
 
