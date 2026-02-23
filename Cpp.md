@@ -60,7 +60,20 @@ echo $LASTEXITCODE
 設定環境找位置/關不需要的參數
 -DCMAKE_PREFIX_PATH=C:/libs/xerces-3.3.0 -DLIBCITYGML_USE_GDAL=OFF
 
-CMakeLists 是用來設定環境的，
+### CMakeLists 
+
+是用來設定環境的，
+
+ADD_EXECUTABLE
+
+SET( PRG_SRCS 
+citygmltest.cpp 
+)
+
+IF( LIBCITYGML_DYNAMIC )
+  ADD_DEFINITIONS( -DLIBCITYGML_DYNAMIC )
+
+install(TARGETS citygmltest citygmlconvert RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 
 cd /d C:\Users\User\Documents\libranies\libcitygml-2.5.3
 rmdir /s /q out\build_C\x64-Release
