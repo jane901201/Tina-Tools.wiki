@@ -12,6 +12,20 @@ Ptr
 
 ## Blender
 https://www.youtube.com/watch?v=XqX5wh4YeRw
+
+``` .obj
+v 0.0 0.0 0.0
+v 1.0 0.0 0.0
+v 0.0 1.0 0.0
+
+vt 0.0 0.0
+vt 1.0 0.0
+
+vn 0.0 0.0 1.0
+
+f 1/1/1 2/2/1 3/1/1
+```
+
 ## Krita
 
 ## Codex
