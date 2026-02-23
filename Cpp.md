@@ -127,3 +127,18 @@ cd vcpkg
 extern "C" __declspec(dllexport) DWORD NvOptimusEnablement = 0x00000001;
 extern "C" __declspec(dllexport) int AmdPowerXpressRequestHighPerformance = 1;
 高性能GPU（ディスクリートGPU）を優先して使うようドライバに通知します。
+
+
+``` C++
+//この .cpp からしか使えない
+
+namespace
+{
+    int counter = 0;
+
+    void helper()
+    {
+        counter++;
+    }
+}
+```
