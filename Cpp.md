@@ -142,3 +142,18 @@ namespace
     }
 }
 ```
+
+### 物件/指標
+項目 | 値メンバ | ポインタ
+-- | -- | --
+メモリ配置 | 内部 | 外部
+new / delete | 不要 | 必要
+null 可能 | ❌ | ✅
+安全性 | 高い | 低い（管理次第）
+パフォーマンス | 高い | 間接参照コストあり
+可変サイズ | 不向き | 向いている
+共有 | できない | できる
+``` C++
+CoordinateSystem coordinateSystem;
+CoordinateSystem* coordinateSystem;
+```
