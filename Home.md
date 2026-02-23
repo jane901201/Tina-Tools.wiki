@@ -14,6 +14,7 @@ Ptr
 https://www.youtube.com/watch?v=XqX5wh4YeRw
 
 ``` .obj
+//Obj檔
 v 0.0 0.0 0.0
 v 1.0 0.0 0.0
 v 0.0 1.0 0.0
