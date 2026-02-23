@@ -42,6 +42,7 @@ https://www.msys2.org/
 再裝 vcpkg
 
 ## CMake
+https://www.youtube.com/watch?v=IBgfeZME2Vw
 C:\Users\User\Documents\libranies\xerces-c-3.3.0\out\build\x64-Debug
 cmake_install可以裝環境在電腦裡
 
