@@ -23,6 +23,16 @@ https://www.geeksforgeeks.org/cpp/static_cast-in-cpp/
 
 unsigned 儲存大於或等於 0 的非負整數
 
+std::vector<int> a = {1,2,3};
+
+std::vector<int> b = std::move(a); // a の内部バッファを b に移動
+
+結果
+
+b → データを所有
+
+a → 有効だが中身は未定義状態（空になることが多い）
+
 ## 環境安裝
 先裝 msys2
 https://www.msys2.org/
