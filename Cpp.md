@@ -157,3 +157,8 @@ null 可能 | ❌ | ✅
 CoordinateSystem coordinateSystem;
 CoordinateSystem* coordinateSystem;
 ```
+
+```C++
+std::shared_ptr<const Polygon> polygon = geometry.getPolygon(0);
+const Polygon& polygon = *geometry.getPolygon(0);
+```
