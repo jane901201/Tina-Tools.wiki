@@ -162,3 +162,9 @@ CoordinateSystem* coordinateSystem;
 std::shared_ptr<const Polygon> polygon = geometry.getPolygon(0);
 const Polygon& polygon = *geometry.getPolygon(0);
 ```
+
+```C++
+//Vector
+v.reserve(10); // メモリだけ確保
+v.resize(10);  // 要素を実際に作る
+```
