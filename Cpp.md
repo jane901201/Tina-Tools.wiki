@@ -168,3 +168,13 @@ const Polygon& polygon = *geometry.getPolygon(0);
 v.reserve(10); // メモリだけ確保
 v.resize(10);  // 要素を実際に作る
 ```
+
+### actual object/pointer
+```C++
+MyClass obj; //object
+obj.value = 10;
+
+MyClass* ptr = new MyClass(); //pointer
+ptr->value = 10;
+
+```
