@@ -178,3 +178,5 @@ MyClass* ptr = new MyClass(); //pointer
 ptr->value = 10;
 
 ```
+
+cstdint
