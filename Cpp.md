@@ -186,3 +186,16 @@ cstdint
 -- | -- | --
 vec3 | float | 描画・GPU
 dvec3 | double | 計算・座標処理
+
+### 參照 &
+``` C++
+const Polygon3D& poly;
+```
+
+### ポインタ *
+``` C++
+struct TESStesselator* tess;
+```
+
+
+
