@@ -180,3 +180,9 @@ ptr->value = 10;
 ```
 
 cstdint
+
+
+型 | 精度 | 用途
+-- | -- | --
+vec3 | float | 描画・GPU
+dvec3 | double | 計算・座標処理
