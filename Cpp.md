@@ -197,5 +197,7 @@ const Polygon3D& poly;
 struct TESStesselator* tess;
 ```
 
+## 其他
+C語言的程式可以直接在C++使用
 
 
