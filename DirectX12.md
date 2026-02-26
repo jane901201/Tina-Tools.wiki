@@ -1,5 +1,55 @@
-Tesselator
+## Tesselator
+GPU Tessellation（リアルタイムレンダリング）
 
+ゲームやリアルタイム描画で言う「テッセレーション」は、通常こちらを指します。
+
+GPU パイプライン内の専用ステージで処理されます：
+
+Hull Shader（制御点の設定）
+
+Tessellator（分割計算）
+
+Domain Shader（最終頂点生成）
+
+👉 特徴
+
+フレームごとに動的に細分化
+
+距離に応じた LOD に最適
+
+高速（並列処理）
+
+つまり DirectX / Vulkan / Metal のハードウェア機能です。
+
+2️⃣ CPU Tessellation（ジオメトリ前処理）
+
+一方、libtess2 や CityGML のようなケースは CPU 側です。
+
+用途は主に：
+
+ポリゴン → 三角形分割（triangulation）
+
+メッシュ生成
+
+データロード時の処理
+
+ナビメッシュ生成
+
+👉 特徴
+
+一度計算して結果を保持
+
+動的 LOD ではない
+
+GPU に送るための準備処理
+
+あなたが今触っている
+CityGML / libtess2 / Unigine Mesh 生成
+は 完全に CPU Tessellation のカテゴリです。
+
+https://github.com/alongubkin/mosp/blob/master/mosp/media/materials/programs/HLSL/Tessellation.hlsl
+
+## 其他
 https://zhuanlan.zhihu.com/p/404792099
 
 // Vertex buffer の中身（GPUメモリ）
@@ -18,3 +68,6 @@ commandList->DrawIndexedInstanced(3, 1, 0, 0, 0);
 
 架構
 Logger
+
+##
+
