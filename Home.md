@@ -75,3 +75,9 @@ bin 是 binary 的縮寫，基本上用來放 .dll 或 .ypd 等等的組合語�
 .dll
 
 .pdb
+
+## VS
+ 1. Rename via Solution Explorer.
+  2. Run Find All References/global search for old file name and old include path.
+  3. Rebuild immediately to catch missed references.
+  4. Keep .vcxproj + .vcxproj.filters under version control and review both diffs together.
