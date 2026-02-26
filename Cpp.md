@@ -205,4 +205,23 @@ int* a, b; //a → pointer b → int 宣告只有前面的會是 pointer...
 ## 其他
 C語言的程式可以直接在C++使用
 
+ Practical options:
+
+  1. Use CMake as source of truth
+
+  - Stop hand-editing .vcxproj/.filters; regenerate project files automatically.
+
+  2. Add a rename/move script (PowerShell)
+
+  - Rename files
+  - Update #include paths with rg + replace
+  - Update .vcxproj and .vcxproj.filters together
+
+  3. Use C++ refactoring tools/plugins
+
+  - ReSharper C++ or Visual Assist can do safer symbol/file refactors than default VS.
+
+  4. CI check to enforce consistency
+
+  - Script fails build if .vcxproj and .filters are out of sync or old include paths remain.
 
