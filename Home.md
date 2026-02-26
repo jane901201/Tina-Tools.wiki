@@ -34,22 +34,6 @@ f 1/1/1 2/2/1 3/1/1
 test\citygmltest.cpp:62
 /skill 顯示目前的 skill
 
-## DirectX12
-// Vertex buffer の中身（GPUメモリ）
-Vertex vertices[] = {
-    v0, v1, v2
-};
-
-// Index buffer の中身（GPUメモリ）
-uint32_t indices[] = {
-    0, 1, 2
-};
-
-commandList->IASetVertexBuffers(...);
-commandList->IASetIndexBuffer(...);
-commandList->DrawIndexedInstanced(3, 1, 0, 0, 0);
-
-
 ## 資料庫
 單位
 UUID BINARY(16)
