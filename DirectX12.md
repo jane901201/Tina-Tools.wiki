@@ -15,3 +15,6 @@ uint32_t indices[] = {
 commandList->IASetVertexBuffers(...);
 commandList->IASetIndexBuffer(...);
 commandList->DrawIndexedInstanced(3, 1, 0, 0, 0);
+
+架構
+Logger
