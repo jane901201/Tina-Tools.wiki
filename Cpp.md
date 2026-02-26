@@ -197,6 +197,11 @@ const Polygon3D& poly;
 struct TESStesselator* tess;
 ```
 
+#### 要注意的點
+``` C++
+int* a, b; //a → pointer b → int 宣告只有前面的會是 pointer...
+```
+
 ## 其他
 C語言的程式可以直接在C++使用
 
