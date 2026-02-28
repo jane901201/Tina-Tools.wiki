@@ -72,5 +72,8 @@ commandList->DrawIndexedInstanced(3, 1, 0, 0, 0);
 架構
 Logger
 
-##
+## 檔案
+.fx 昔は主流だったシェーダー統合フォーマット。但現在不太常見了
+
+.hlsl 常見的
 
