@@ -34,6 +34,10 @@ f 1/1/1 2/2/1 3/1/1
 test\citygmltest.cpp:62
 /skill 顯示目前的 skill
 
+SKILL.md 比較細解的內容
+AGENTS 通用規則
+
+
 ## 資料庫
 單位
 UUID BINARY(16)
