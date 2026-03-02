@@ -226,3 +226,10 @@ C語言的程式可以直接在C++使用
   - Script fails build if .vcxproj and .filters are out of sync or old include paths remain.
 
 code review AI 不需要被上傳的重新生成資料
+
+constexpr int Add(int a, int b)
+{
+    return a + b;
+}
+
+constexpr int result = Add(2, 3); // コンパイル時に計算
