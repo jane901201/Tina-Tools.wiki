@@ -37,9 +37,9 @@ a → 有効だが中身は未定義状態（空になることが多い）
 先裝 msys2
 https://www.msys2.org/
 
-先裝 cmake
+cmake 去官網下載
 
-再裝 vcpkg
+vcpkg 從 git 裝
 
 ## CMake
 https://www.youtube.com/watch?v=IBgfeZME2Vw
