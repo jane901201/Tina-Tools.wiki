@@ -1,6 +1,22 @@
 ## 環境安裝
 https://www.youtube.com/watch?v=Qhk7q06IZhM
 
+ # 1) Get the repo's local vcpkg (recommended)
+  git submodule update --init --recursive
+
+  # If you didn't clone with git/submodules, do this instead:
+  # git clone https://github.com/microsoft/vcpkg.git vcpkg
+
+  # 2) Bootstrap vcpkg
+  .\vcpkg\bootstrap-vcpkg.bat
+
+  # 3) Install Ninja (if missing)
+  winget install Ninja-build.Ninja
+
+  # 4) Configure (this triggers manifest dependency install from vcpkg.json)
+  cmake --preset x64-Debug
+
+
 ## Tesselator
 GPU Tessellation（リアルタイムレンダリング）
 
