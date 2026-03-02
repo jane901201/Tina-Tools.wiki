@@ -21,7 +21,7 @@ unsafe
 }
 
 
-清 Unity 暫存的
+## 清 Unity 暫存的
 C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
 
 -ExecutionPolicy Bypass -File "..\MagnetBoy\Polarity\run-clean.ps1" -RepoPath "..\MagnetBay\Polarity"
