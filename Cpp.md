@@ -274,6 +274,7 @@ C++
 ```
 
 ### Plmpl(Opaque pointer)
+``` C++
 class ToolWindow {
 public:
  ToolWindow();
@@ -284,3 +285,4 @@ private:
  Impl* impl; // hides Qt members
 
 };
+```
