@@ -238,7 +238,8 @@ constexpr int result = Add(2, 3); // コンパイル時に計算
 環境是 Cmake 的話，基本上設定會跟著 cmake 的設定跑
 
 ### 情境一:ビルドでどちらか一方を選ぶ
-#### cmake
+
+cmake
 ``` cmake
 option(USE_VULKAN "Use Vulkan backend" OFF)
 
@@ -247,5 +248,16 @@ if(USE_VULKAN)
 else()
  target_compile_definitions(MyTarget PRIVATE RHI_DX12=1)
 endif()
+```
+
+C++
+``` C++
+#if defined(RHI_VULKAN)
+ #include "RHI/Vulkan/VulkanDevice.h"
+#elif defined(RHI_DX12)
+ #include "RHI/DX12/Dx12Device.h"
+#else
+ #error "Select exactly one RHI backend"
+#endif
 ```
 
