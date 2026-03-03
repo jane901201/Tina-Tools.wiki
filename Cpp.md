@@ -286,3 +286,84 @@ private:
 
 };
 ```
+
+## async
+``` C++
+#include <iostream>
+#include <future>
+
+int HeavyTask()
+{
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    return 42;
+}
+
+int main()
+{
+    std::future<int> result =
+        std::async(std::launch::async, HeavyTask);
+
+    std::cout << "Doing something else...\n";
+
+    int value = result.get(); // ここで待機（ブロック）
+    std::cout << "Result: " << value << "\n";
+}
+
+std::async(std::launch::async, func);        // 必ず別スレッド
+std::async(std::launch::deferred, func);     // get() まで実行されない
+std::async(func);                            // 実装依存（どちらでも可）
+
+auto future = std::async(std::launch::async, []() {
+    throw std::runtime_error("error");
+    return 1;
+});
+
+try {
+    future.get();
+}
+catch (const std::exception& e) {
+    std::cout << e.what();
+}
+
+
+#include <thread>
+#include <iostream>
+
+void Work() {
+    std::cout << "Hello from worker\n";
+}
+
+int main() {
+    std::thread t(Work);
+    t.join(); // 必須
+}
+
+#include <future>
+#include <thread>
+#include <iostream>
+
+int Heavy(int x) {
+    return x * 2;
+}
+
+int main() {
+    std::packaged_task<int(int)> task(Heavy);
+    std::future<int> fut = task.get_future();
+
+    std::thread t(std::move(task), 21); // task をスレッドへムーブ
+    t.join();
+
+    std::cout << fut.get() << "\n"; // 42
+}
+
+#include <thread>
+#include <iostream>
+
+void Work() {
+    std::cout << "work\n";
+}
+
+int main() {
+    std::jthread t(Work); // スコープを抜けると自動 join
+}
+```
