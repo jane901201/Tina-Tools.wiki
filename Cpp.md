@@ -238,6 +238,7 @@ constexpr int result = Add(2, 3); // コンパイル時に計算
 環境是 Cmake 的話，基本上設定會跟著 cmake 的設定跑
 
 ### 情境一:ビルドでどちらか一方を選ぶ
+#### cmake
 ``` cmake
 option(USE_VULKAN "Use Vulkan backend" OFF)
 
