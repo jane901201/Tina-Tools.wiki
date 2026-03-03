@@ -125,3 +125,5 @@ SampleGame.exe（利用者の参考）
 
 Qt は Tools 側に閉じる（公開しない）
 
+## 雜項
+https://google.github.io/styleguide/cppguide.html#Forward_Declarations
