@@ -179,6 +179,18 @@ ptr->value = 10;
 
 ```
 
+### 靜態 method
+``` C++
+//.cpp
+Widget::create();
+
+//.h
+class WidgetLabel {
+public:
+ static Widget* create();
+};
+```
+
 cstdint
 
 
