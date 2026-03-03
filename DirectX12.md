@@ -93,3 +93,35 @@ Logger
 
 .hlsl 常見的
 
+## SDK 公開時的處理
+### 1) SDK（公開）と Qt（内部）を “モジュール分離” する
+配布物の構成例
+
+- EngineSDK（公開）
+
+ - include/Engine/*.h（公開ヘッダ：Qt禁止）
+
+lib/EngineSDK.lib（利用者がリンクする唯一の .lib）
+
+bin/EngineSDK.dll（Qt依存なしが理想）
+
+EngineRuntime（内部/実行時）
+
+bin/EngineRuntime.dll（DXなど）
+
+ToolsQt（内部ツール）
+
+bin/EngineToolsQt.dll
+
+bin/Qt5Core.dll / Qt5Widgets.dll / plugins/...（ここにだけ置く）
+
+Examples
+
+SampleGame.exe（利用者の参考）
+
+ポイント：
+
+利用者は EngineSDK だけ 見える
+
+Qt は Tools 側に閉じる（公開しない）
+
