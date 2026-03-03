@@ -1,6 +1,9 @@
 ## 環境安裝
 https://www.youtube.com/watch?v=Qhk7q06IZhM
 
+<img width="1874" height="1279" alt="image" src="https://github.com/user-attachments/assets/c1e5bdc4-471f-4d7d-8b7e-7138ba63d4f4" />
+從別的專案下載時 Clion 要設定的東西
+
  # 1) Get the repo's local vcpkg (recommended)
   git submodule update --init --recursive
 
