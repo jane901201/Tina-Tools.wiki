@@ -233,3 +233,18 @@ constexpr int Add(int a, int b)
 }
 
 constexpr int result = Add(2, 3); // コンパイル時に計算
+
+## Macro
+環境是 Cmake 的話，基本上設定會跟著 cmake 的設定跑
+
+### 情境一:ビルドでどちらか一方を選ぶ
+``` cmake
+option(USE_VULKAN "Use Vulkan backend" OFF)
+
+if(USE_VULKAN)
+ target_compile_definitions(MyTarget PRIVATE RHI_VULKAN=1)
+else()
+ target_compile_definitions(MyTarget PRIVATE RHI_DX12=1)
+endif()
+```
+
