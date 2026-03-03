@@ -273,3 +273,14 @@ C++
 #endif
 ```
 
+### Plmpl(Opaque pointer)
+class ToolWindow {
+public:
+ ToolWindow();
+ ~ToolWindow();
+ void show();
+private:
+ struct Impl; //incomplete type
+ Impl* impl; // hides Qt members
+
+};
