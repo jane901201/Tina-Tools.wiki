@@ -389,3 +389,16 @@ std::array<double, 3> origin = { 0.0, 0.0, 0.0 };
 
 ## COM
 https://learn.microsoft.com/en-us/windows/win32/com/com-technical-overview
+
+## extern
+
+因為C沒有很多C++特性，為了防止衝突而需要
+
+``` C++
+extern "C"
+{
+    // Used to enable the "Agility SDK" components
+    __declspec(dllexport) extern const UINT D3D12SDKVersion = D3D12_SDK_VERSION;
+    __declspec(dllexport) extern const char* D3D12SDKPath = ".\\D3D12\\";
+}
+```
