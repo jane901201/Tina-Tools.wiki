@@ -385,3 +385,7 @@ IDE refactor 會壞掉
 ``` C++
 std::array<double, 3> origin = { 0.0, 0.0, 0.0 };
 ```
+
+
+## COM
+https://learn.microsoft.com/en-us/windows/win32/com/com-technical-overview
