@@ -367,3 +367,5 @@ int main() {
     std::jthread t(Work); // スコープを抜けると自動 join
 }
 ```
+
+const char* filename = R"(E:\UNIGINE Projects\XML_Test_2_11\xml_datas\berlin_open_data_sample_data.citygml)";
