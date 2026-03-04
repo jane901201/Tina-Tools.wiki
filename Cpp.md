@@ -369,3 +369,15 @@ int main() {
 ```
 
 const char* filename = R"(E:\UNIGINE Projects\XML_Test_2_11\xml_datas\berlin_open_data_sample_data.citygml)";
+
+
+像 Unreal / Unity / Frostbite 都避免這種 _In_ 類 macro，
+因為：
+
+macro 不安全
+
+macro 不受 type system 保護
+
+IDE refactor 會壞掉
+
+所以現在 現代 C++ API 設計幾乎不用這種 annotation macro。
