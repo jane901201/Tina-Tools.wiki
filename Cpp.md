@@ -381,3 +381,7 @@ macro 不受 type system 保護
 IDE refactor 會壞掉
 
 所以現在 現代 C++ API 設計幾乎不用這種 annotation macro。
+
+``` C++
+std::array<double, 3> origin = { 0.0, 0.0, 0.0 };
+```
