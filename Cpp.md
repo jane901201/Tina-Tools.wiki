@@ -30,7 +30,16 @@ reinterpret_cast | low-level conversion
 static_cast
 https://www.geeksforgeeks.org/cpp/static_cast-in-cpp/
 
+``` C++
+int a = 10;
+double b = static_cast<double>(a);
 
+class Base {};
+class Derived : public Base {};
+
+Base* b = new Derived();
+Derived* d = static_cast<Derived*>(b);
+```
 
 unsigned 儲存大於或等於 0 的非負整數
 
