@@ -19,6 +19,8 @@ Visual Studio 環境設定
 C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.44.35112\x64\Microsoft.VC143.CRT
 
 
+mutex 
+
 ## 型別轉換
 cast | purpose
 -- | --
