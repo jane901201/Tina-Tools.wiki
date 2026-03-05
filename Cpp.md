@@ -18,8 +18,19 @@ https://domiyanyue.medium.com/c-development-tutorial-4-static-and-dynamic-librar
 Visual Studio 環境設定
 C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.44.35112\x64\Microsoft.VC143.CRT
 
+
+## 型別轉換
+cast | purpose
+-- | --
+static_cast | normal conversions
+dynamic_cast | safe polymorphic cast
+const_cast | remove const
+reinterpret_cast | low-level conversion
+
 static_cast
 https://www.geeksforgeeks.org/cpp/static_cast-in-cpp/
+
+
 
 unsigned 儲存大於或等於 0 的非負整數
 
