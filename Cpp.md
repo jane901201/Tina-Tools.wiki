@@ -432,3 +432,7 @@ extern "C"
 不要な引数 → nullptr
 
 以後設計相關程式也把這些考慮進去
+
+## 例外
+noexcept / throw()
+API 本身有自己的例外處理方式時寫
