@@ -442,3 +442,6 @@ API contract | function does not throw exceptions
 optimization | compiler can optimize
 design | this function avoids exceptions
 
+stack unwinding
+RTTI
+metadata
