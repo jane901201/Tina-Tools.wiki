@@ -435,4 +435,10 @@ extern "C"
 
 ## 例外
 noexcept / throw()
-API 本身有自己的例外處理方式時寫
+
+Purpose | Explanation
+-- | --
+API contract | function does not throw exceptions
+optimization | compiler can optimize
+design | this function avoids exceptions
+
