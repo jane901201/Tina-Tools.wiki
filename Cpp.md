@@ -424,3 +424,11 @@ extern "C"
     __declspec(dllexport) extern const char* D3D12SDKPath = ".\\D3D12\\";
 }
 ```
+
+## 寫法風格
+
+必要な引数 → 指定
+
+不要な引数 → nullptr
+
+以後設計相關程式也把這些考慮進去
