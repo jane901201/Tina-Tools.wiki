@@ -445,3 +445,10 @@ design | this function avoids exceptions
 stack unwinding
 RTTI
 metadata
+
+## size_t
+會根據環境調整 byte 數量
+Descriptor heap = 一塊 GPU memory array
+ptr += descriptorSize 地址計算
+
+
