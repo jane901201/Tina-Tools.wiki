@@ -465,4 +465,5 @@ https://www.youtube.com/watch?v=_Ivd3qzgT7U
 Descriptor heap = 一塊 GPU memory array
 ptr += descriptorSize 地址計算
 
-
+## SIMD
+https://www.youtube.com/watch?v=AT5nuQQO96o&t=217s
