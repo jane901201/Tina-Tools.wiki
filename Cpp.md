@@ -453,7 +453,7 @@ RTTI
 metadata
 
 
-
+引擎通常都禁止 try catch 的傳統寫法
 
 ## size_t
 會根據環境調整 byte 數量
