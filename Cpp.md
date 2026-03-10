@@ -442,9 +442,18 @@ API contract | function does not throw exceptions
 optimization | compiler can optimize
 design | this function avoids exceptions
 
+https://dev.epicgames.com/documentation/en-us/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine?application_version=5.0
+
+https://www.reddit.com/r/cpp/comments/17av5eq/c_developers_who_dont_use_exceptions_how_do_you/?utm_source=chatgpt.com
+
+https://gamedev.stackexchange.com/questions/2762/throwing-exceptions-in-c-game-dlls-pros-and-cons?utm_source=chatgpt.com
+
 stack unwinding
 RTTI
 metadata
+
+
+
 
 ## size_t
 會根據環境調整 byte 數量
