@@ -455,6 +455,11 @@ metadata
 
 引擎通常都禁止 try catch 的傳統寫法
 
+### 一些解釋例外的影片
+https://www.youtube.com/watch?v=LorcxyJ9zr4
+https://www.youtube.com/watch?v=Oy-VTqz1_58
+https://www.youtube.com/watch?v=_Ivd3qzgT7U
+
 ## size_t
 會根據環境調整 byte 數量
 Descriptor heap = 一塊 GPU memory array
