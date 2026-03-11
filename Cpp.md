@@ -485,3 +485,32 @@ ptr += descriptorSize 地址計算
 
 ## SIMD
 https://www.youtube.com/watch?v=AT5nuQQO96o&t=217s
+
+## typedef/using
+``` C++
+#include <bit/stdc++.h>
+
+using namespace std;
+
+int main(){
+    typedef std::vector<int> vInt; //舊版定義參數的
+    using vInt = std::vector<int>; //C++新增定義參數，可以做更多事
+
+    vInt v;
+
+    v.push_back(190);
+    v.push_back(180);
+    v.push_back(10);
+    v.push_back(10);
+    v.push_back(27);
+  
+    for (auto X : v) {
+        cout << X << " ";
+    }
+  
+    return 0;
+
+}
+```
+
+
