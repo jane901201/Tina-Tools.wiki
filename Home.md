@@ -97,6 +97,11 @@ public:
         cout << "data = " << data << "\n";
     }
 
+    explicit MyInteger(int n) : data(n) { //這樣寫才能避免 implicit conversion
+        cout << "data = " << data "\n";   
+    }
+
+
 private:
     int data;
 };
