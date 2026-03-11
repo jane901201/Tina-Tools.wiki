@@ -85,3 +85,27 @@ bin 是 binary 的縮寫，基本上用來放 .dll 或 .ypd 等等的組合語�
   2. Run Find All References/global search for old file name and old include path.
   3. Rebuild immediately to catch missed references.
   4. Keep .vcxproj + .vcxproj.filters under version control and review both diffs together.
+
+### explicit conversion
+``` C++
+#include <iostream>
+using namespace std;
+
+class MyInteger {
+public:
+    MyInteger(int n) : data(n) {
+        cout << "data = " << data << "\n";
+    }
+
+private:
+    int data;
+};
+
+int main(){
+    MyInteger n1 = 5; //implicit conversion
+    MyInteger n2(6);
+    return 0;
+}
+```
+
+
