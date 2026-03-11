@@ -231,6 +231,24 @@ const Polygon3D& poly;
 struct TESStesselator* tess;
 ```
 
+### 設定數值
+``` C++
+#include <iostream>
+
+void SetValue(int* out_value){
+    if(out_value){
+        *out_value = 42;
+    }
+}
+
+int main(){
+    int number = 0;
+    SetValue(&number);
+    std::cout << number << std::endll;
+}
+```
+
+
 #### 要注意的點
 ``` C++
 int* a, b; //a → pointer b → int 宣告只有前面的會是 pointer...
