@@ -515,3 +515,17 @@ int main(){
 
 enum class 是讓型態更安全的寫法
 
+
+## 參照/指標/值
+方法 | 宣言 | 呼び出し
+-- | -- | --
+value | void f(int x) | f(a)
+pointer | void f(int* x) | f(&a)
+reference | void f(int& x) | f(a)
+
+``` C++
+void f(int x)  //傳值，傳進去的值不能在 function 裡改變
+void f(int* x) //傳指標，寫成&a，可以在 function 裡改值
+void f(int& x) //傳參考，寫成 a，可以在 function 裡改值
+```
+
