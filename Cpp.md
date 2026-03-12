@@ -513,4 +513,5 @@ int main(){
 }
 ```
 
+enum class 是讓型態更安全的寫法
 
