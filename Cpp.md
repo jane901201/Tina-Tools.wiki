@@ -524,8 +524,8 @@ pointer | void f(int* x) | f(&a)
 reference | void f(int& x) | f(a)
 
 ``` C++
-void f(int x)  //傳值，傳進去的值不能在 function 裡改變
-void f(int* x) //傳指標，寫成&a，可以在 function 裡改值
-void f(int& x) //傳參考，寫成 a，可以在 function 裡改值
+void f(int x)  //傳值，傳進去的值不能在 function 裡改變，不可以有 nullptr
+void f(int* x) //傳指標，寫成&a，可以在 function 裡改值，可以有 nullptr
+void f(int& x) //傳參考，寫成 a，可以在 function 裡改值，不可以有 nullptr
 ```
 
