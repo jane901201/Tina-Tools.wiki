@@ -529,3 +529,6 @@ void f(int* x) //傳指標，寫成&a，可以在 function 裡改值，可以有
 void f(int& x) //傳參考，寫成 a，可以在 function 裡改值，不可以有 nullptr
 ```
 
+```C++
+BuildingPartInfo() = default; //有預設值
+```
