@@ -532,3 +532,9 @@ void f(int& x) //傳參考，寫成 a，可以在 function 裡改值，不可以
 ```C++
 BuildingPartInfo() = default; //有預設值
 ```
+
+## 左值右值
+種類 | 意味
+-- | --
+lvalue | 名前があり、メモリアドレスを持つ
+rvalue | 一時的な値、名前がない
