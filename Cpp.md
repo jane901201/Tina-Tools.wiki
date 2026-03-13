@@ -538,3 +538,7 @@ BuildingPartInfo() = default; //有預設值
 -- | --
 lvalue | 名前があり、メモリアドレスを持つ
 rvalue | 一時的な値、名前がない
+
+```C++
+int&& r = 5; //rvalue
+```
