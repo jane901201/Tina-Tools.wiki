@@ -565,3 +565,6 @@ int&& r = 5; //rvalue
 
 # pragma once //現代的寫法
 ```
+
+## fallthrough nodiscard maybe_unused
+https://zh-blog.logan.tw/2020/07/19/cxx-17-fallthrough-nodiscard-maybe-unused-attribute/
