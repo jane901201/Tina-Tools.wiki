@@ -39,8 +39,16 @@ double b = static_cast<double>(a);
 class Base {};
 class Derived : public Base {};
 
-Base* b = new Derived();
+Base* b = new Derived(); //這樣寫用 static_cast 沒問題
 Derived* d = static_cast<Derived*>(b);
+
+Base* b = new Base();
+Derived* d = static_cast<Derived*>(b); //這就不行
+
+Base* b = new Derived();
+Derived* d = dynamic_cast<Derived*>(b);
+if(d == nullptr) { // 可以確認
+}
 ```
 
   | static_cast | dynamic_cast
