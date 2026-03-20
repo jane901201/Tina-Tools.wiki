@@ -43,6 +43,13 @@ Base* b = new Derived();
 Derived* d = static_cast<Derived*>(b);
 ```
 
+  | static_cast | dynamic_cast
+-- | -- | --
+チェック | コンパイル時 | 実行時（RTTI）
+安全性 | 低い（自己責任） | 高い（失敗を検出）
+用途 | 一般的な型変換 | ポリモーフィズム（継承）
+速度 | 速い | 遅い
+
 unsigned 儲存大於或等於 0 的非負整數
 
 std::vector<int> a = {1,2,3};
