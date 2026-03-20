@@ -542,3 +542,13 @@ rvalue | 一時的な値、名前がない
 ```C++
 int&& r = 5; //rvalue
 ```
+
+## 舊寫法/新寫法
+```C++
+#ifndef VEC3_H //舊，防止重複讀取
+#define VEC3_H
+
+#endif
+
+# pragma once //現代的寫法
+```
