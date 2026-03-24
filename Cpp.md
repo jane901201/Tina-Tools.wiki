@@ -568,3 +568,5 @@ int&& r = 5; //rvalue
 
 ## fallthrough nodiscard maybe_unused
 https://zh-blog.logan.tw/2020/07/19/cxx-17-fallthrough-nodiscard-maybe-unused-attribute/
+
+https://tigercosmos.xyz/post/2023/06/c++/stringview/
