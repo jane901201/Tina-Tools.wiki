@@ -570,3 +570,15 @@ int&& r = 5; //rvalue
 https://zh-blog.logan.tw/2020/07/19/cxx-17-fallthrough-nodiscard-maybe-unused-attribute/
 
 https://tigercosmos.xyz/post/2023/06/c++/stringview/
+
+```C++
+ray(const point3& origin, const vec3& direction)
+    : orig(origin), dir(direction) {} //只初始化一次，所以速度更快
+```
+
+```C++
+ray(const point3& origin, const vec3& direction) {
+    orig = origin; //會先初始化，之後再代入，會有兩步驟
+    dir = direction;
+}
+```
