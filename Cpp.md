@@ -602,6 +602,8 @@ virtual void foo() = 0; //= 0 為必定得實裝此 funciton
 
 中身（メンバ）はまだ知らなくてOK
 
+不需要實體只需要指標的時候
+
 ```C++
 namespace custom_citygml {
 	class BuildingPartInfo;
