@@ -597,4 +597,14 @@ public:
 virtual void foo() = 0; //= 0 為必定得實裝此 funciton
 ```
 
+## forward declaration
+「このクラスは存在するよ」とだけ伝える
 
+中身（メンバ）はまだ知らなくてOK
+
+```C++
+namespace custom_citygml {
+	class BuildingPartInfo;
+	class TaiwanCityModel;
+}
+```
