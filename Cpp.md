@@ -610,3 +610,11 @@ namespace custom_citygml {
 	class TaiwanCityModel;
 }
 ```
+
+## map
+特性 | unordered_map | map
+-- | -- | --
+データ構造 | ハッシュテーブル | 赤黒木
+順序 | ❌ なし | ✅ ソート済み
+検索 | O(1) 平均 | O(log n)
+最悪 | O(n) | O(log n)
