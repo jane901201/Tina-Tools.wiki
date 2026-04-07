@@ -582,3 +582,19 @@ ray(const point3& origin, const vec3& direction) {
     dir = direction;
 }
 ```
+
+## default コンパイラに実装を自動生成させる
+```C++
+class A {
+public:
+	A() = default;
+	~A() = default;
+	A(const A&) = default;
+};
+```
+## virtual
+```C++
+virtual void foo() = 0; //= 0 為必定得實裝此 funciton
+```
+
+
