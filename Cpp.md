@@ -618,3 +618,7 @@ namespace custom_citygml {
 順序 | ❌ なし | ✅ ソート済み
 検索 | O(1) 平均 | O(log n)
 最悪 | O(n) | O(log n)
+
+## [[maybe-unused]] (void)
+https://discourse.llvm.org/t/maybe-unused-vs-attribute-unused-vs-void-var-for-assert-variables/64212
+
