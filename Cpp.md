@@ -622,3 +622,9 @@ namespace custom_citygml {
 ## [[maybe-unused]] (void)
 https://discourse.llvm.org/t/maybe-unused-vs-attribute-unused-vs-void-var-for-assert-variables/64212
 
+項目 | (void)x; | [[maybe_unused]]
+-- | -- | --
+何をする？ | 使ったことにする | 未使用でもOKにする
+タイミング | 実行文（statement） | 宣言（declaration）
+実際に使用扱い？ | ✔ YES | ❌ NO
+Cでも使える？ | ✔ YES | ❌（C++17〜）
