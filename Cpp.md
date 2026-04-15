@@ -628,3 +628,6 @@ https://discourse.llvm.org/t/maybe-unused-vs-attribute-unused-vs-void-var-for-as
 タイミング | 実行文（statement） | 宣言（declaration）
 実際に使用扱い？ | ✔ YES | ❌ NO
 Cでも使える？ | ✔ YES | ❌（C++17〜）
+
+## QTransform
+https://www.cnblogs.com/ITnoteforlsy/p/18148656
