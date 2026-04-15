@@ -631,3 +631,40 @@ Cでも使える？ | ✔ YES | ❌（C++17〜）
 
 ## QTransform
 https://www.cnblogs.com/ITnoteforlsy/p/18148656
+
+好，直接給你完整展開 👍
+
+---
+
+## 🇯🇵 日本語版
+
+2つの 3×3 行列：
+
+[
+A =
+\begin{bmatrix}
+a & b & c \
+d & e & f \
+g & h & i
+\end{bmatrix}
+,\quad
+B =
+\begin{bmatrix}
+j & k & l \
+m & n & o \
+p & q & r
+\end{bmatrix}
+]
+
+その積 ( C = A \times B ) は：
+
+[
+C =
+\begin{bmatrix}
+a j + b m + c p & a k + b n + c q & a l + b o + c r \
+d j + e m + f p & d k + e n + f q & d l + e o + f r \
+g j + h m + i p & g k + h n + i q & g l + h o + i r
+\end{bmatrix}
+]
+
+---
