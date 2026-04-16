@@ -5,13 +5,6 @@ Welcome to the Tina-Tools wiki!
 
 ## Unreal
 
-## Unigine
-<img width="183" height="320" alt="image" src="https://github.com/user-attachments/assets/e8338031-3826-4a71-817c-9402f2ef2105" />
-
-Ptr
-
-Visualizer
-
 ## Blender
 https://www.youtube.com/watch?v=XqX5wh4YeRw
 
