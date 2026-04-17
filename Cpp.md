@@ -650,3 +650,11 @@ const int gui_flags = Unigine::Gui::ALIGN_OVERLAP
                     | Unigine::Gui::ALIGN_LEFT 
                     | Unigine::Gui::ALIGN_TOP;
 ```
+
+```
+	pointer->addCallback(
+		Unigine::Gui::RELEASED,
+		MakeCallback(this, static_cast<void (CameraControlUI::*)(Unigine::WidgetPtr)>(&CameraControlUI::resetPointerPosition))
+	);
+
+```
