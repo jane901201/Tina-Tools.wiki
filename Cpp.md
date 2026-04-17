@@ -638,3 +638,15 @@ https://www.cnblogs.com/ITnoteforlsy/p/18148656
 
 <img width="609" height="263" alt="image" src="https://github.com/user-attachments/assets/bbb03611-263f-4df5-a6bc-606519d909dc" />
 ---
+
+## bit演算
+https://qiita.com/drken/items/7c6ff2aa4d8fce1c9361
+
+實際上會用到的地方
+
+```C++
+//這樣可以讓 GUI 的排版同時一起作用 | 是可以讓這些數字結合的方式
+const int gui_flags = Unigine::Gui::ALIGN_OVERLAP 
+                    | Unigine::Gui::ALIGN_LEFT 
+                    | Unigine::Gui::ALIGN_TOP;
+```
