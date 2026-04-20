@@ -658,3 +658,17 @@ const int gui_flags = Unigine::Gui::ALIGN_OVERLAP
 	);
 
 ```
+
+
+## Log
+```C++
+Unigine::Log::message(
+	"Pointer screen position: (%d, %d), origin: (%.2f, %.2f), delta: (%.2f, %.2f)\n",
+	pointer->getScreenPositionX(), //如果實際為 int, %.2f 會顯示不出來，要寫 %d
+	pointer->getScreenPositionY(),
+	origin_pointer_screen_position.x,
+	origin_pointer_screen_position.y,
+	delta_x,
+	delta_y
+);
+```
