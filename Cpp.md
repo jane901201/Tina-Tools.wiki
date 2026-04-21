@@ -672,3 +672,9 @@ Unigine::Log::message(
 	delta_y
 );
 ```
+
+## unused
+```C++
+(void)sender; //這樣寫能防止警告跳出來
+```
+
