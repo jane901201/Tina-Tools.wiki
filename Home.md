@@ -59,6 +59,7 @@ where.exe
 
 curl.exe -I https://www.nuget.org
 
+--x-wait-for-lock
 
 ## .git
 worktree
