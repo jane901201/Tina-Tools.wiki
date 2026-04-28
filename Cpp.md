@@ -16,8 +16,31 @@ https://domiyanyue.medium.com/c-development-tutorial-4-static-and-dynamic-librar
 Visual Studio 環境設定
 C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.44.35112\x64\Microsoft.VC143.CRT
 
+## Thread
+
+atomic
+単一変数に対するスレッド安全な操作
+```C++
+#include <atomic>
+
+std::atomic<int> counter = 0;
+
+counter++;  // スレッド安全
+```
+一度に1つのスレッドだけ通すロック
+```C++
+#include <mutex>
+
+std::mutex mtx;
+
+void func() {
+    std::lock_guard<std::mutex> lock(mtx);
+    // この中は1スレッドのみ
+}
+```
 
 mutex 
+
 
 ## 型別轉換
 cast | purpose
