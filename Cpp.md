@@ -682,3 +682,33 @@ Unigine::Log::message(
 mutable volatile int lock; 
 ```
 
+## volatile
+最適化を抑制するためのキーワードです。
+
+コンパイラに対して「この値は外部から変更される可能性がある」と伝える
+毎回メモリから読み書きする（レジスタにキャッシュしない）
+
+主な用途：
+
+マルチスレッド（※ただし完全な同期ではない）
+ハードウェアレジスタ
+割り込み処理
+
+👉 ただし重要：
+volatile は スレッド安全を保証しない
+（atomic や mutex の代わりにはならない）
+
+## mutable
+```C++
+class A {
+public:
+    void func() const {
+        lock = 1; // allowed because of mutable
+    }
+
+private:
+    mutable int lock;
+};
+```
+通常は const 関数ではメンバを書き換えられませんが、
+mutable を付けると例外的に変更可能になります。
