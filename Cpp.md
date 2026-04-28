@@ -678,3 +678,7 @@ Unigine::Log::message(
 (void)sender; //這樣寫能防止警告跳出來
 ```
 
+```C++
+mutable volatile int lock; 
+```
+
