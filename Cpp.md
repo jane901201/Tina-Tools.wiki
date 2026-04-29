@@ -735,3 +735,40 @@ private:
 ```
 通常は const 関数ではメンバを書き換えられませんが、
 mutable を付けると例外的に変更可能になります。
+
+## Const
+基本上標記為 const 的 function，裡面的值不能被更改
+```C++
+class A {
+public:
+    void func() const {
+        x = 10; // ❌ エラー
+    }
+
+private:
+    int x;
+};
+```
+例外
+```C++
+class A {
+public:
+    void func() const {
+        x = 10; // ⭕ OK
+    }
+
+private:
+    mutable int x;
+};
+
+class A {
+public:
+    void func() const {
+        *ptr = 10; // ⭕ OK（中身は変更できる）
+    }
+
+private:
+    int* ptr;
+};
+```
+
