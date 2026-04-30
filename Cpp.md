@@ -565,6 +565,21 @@ void f(int* x) //傳指標，寫成&a，可以在 function 裡改值，可以有
 void f(int& x) //傳參考，寫成 a，可以在 function 裡改值，不可以有 nullptr
 ```
 
+## function 的叫法
+```C++
+CityInfoUI* cityInfoUI = new CityInfoUI();
+cityInfoUI->Initial(); //指標用 -> 寫法
+```
+
+```C++
+CityInfoUI cityInfoUI;
+cityInfoUI.Initial(); //物件用 . 寫法
+```
+
+```C++
+CityInfoUI::Initial(); //function 為 static 時的寫法
+```
+
 ```C++
 BuildingPartInfo() = default; //有預設值
 ```
