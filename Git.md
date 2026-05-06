@@ -1,0 +1,1 @@
+git -c http.sslVerify=false clone --bare https://帳號@id/xxx/yyy.git
