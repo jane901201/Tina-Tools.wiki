@@ -17,4 +17,6 @@ WinUser
 
 ## 找東西
 Get-ChildItem -Path . -Filter *.xxx -Recurse
-gci . -Filter *.basemat -Recurse
+
+
+gci . -Filter *.xxx -Recurse
