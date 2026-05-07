@@ -53,3 +53,7 @@ linker: OK，我在 shpopen.obj 找到
 <hr><h1>🔥 最關鍵理解（真的要記）</h1><blockquote><p><code inline="">.obj</code> 就是「已經變成機器碼的函式實體」</p></blockquote><hr><h1>✔ 為什麼你需要 <code inline="">.obj</code>？</h1><p>因為：</p><p>👉 linker 只認機器碼<br>👉 不認 <code inline="">.c</code> / <code inline="">.h</code></p><hr><h1>🧠 最後一句話</h1><blockquote><p><code inline="">.h</code> 讓你「寫得過編譯」<br><code inline="">.obj</code> 讓你「真的能跑」</p></blockquote><hr><p>如果你要，我可以幫你畫一張「你現在 shapelib 在哪一步斷掉」的流程圖，會更直覺 👀</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+
+## _FORCE_INLINE_
+https://learn.microsoft.com/en-us/cpp/cpp/inline-functions-cpp?view=msvc-170
