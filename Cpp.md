@@ -476,6 +476,10 @@ int main() {
 
 const char* filename = R"(E:\UNIGINE Projects\XML_Test_2_11\xml_datas\berlin_open_data_sample_data.citygml)";
 
+```C++
+using high_resolution_clock = steady_clock;
+```
+
 
 像 Unreal / Unity / Frostbite 都避免這種 _In_ 類 macro，
 因為：
