@@ -821,3 +821,5 @@ private:
 };
 ```
 
+### std::all_of, std::any_of, std::none_of
+https://en.cppreference.com/cpp/algorithm/all_any_none_of
