@@ -823,3 +823,22 @@ private:
 
 ### std::all_of, std::any_of, std::none_of
 https://en.cppreference.com/cpp/algorithm/all_any_none_of
+
+### 算CPU時間
+```C++
+m_start_at = std::chrono::high_resolution_clock::now();
+
+m_XXX->update(m_player);
+
+m_end_at = std::chrono::high_resolution_clock::now();
+
+m_label->setText(
+	String::format(
+		u8"%s\nXXX update time: %d",
+		m_label->getText(),
+		std::chrono::duration_cast<std::chrono::microseconds>(
+			m_end_at - m_start_at
+		).count()
+	)
+);
+```
