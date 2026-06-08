@@ -842,3 +842,17 @@ m_label->setText(
 	)
 );
 ```
+
+### lambda
+```C++
+int count = 0;
+
+auto countAdjacentRepeats = [&](const Vector<vec2>& points) -> int
+{
+    count++;
+};
+
+//[&] 参照渡し //[=] 値渡し //[count] count だけ値渡し
+
+```
+
