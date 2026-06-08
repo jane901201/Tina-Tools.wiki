@@ -853,6 +853,6 @@ auto countAdjacentRepeats = [&](const Vector<vec2>& points) -> int
 };
 
 //[&] 参照渡し //[=] 値渡し //[count] count だけ値渡し
-
+// -> int 明確的回傳值指定
 ```
 
