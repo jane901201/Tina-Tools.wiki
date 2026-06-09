@@ -856,3 +856,4 @@ auto countAdjacentRepeats = [&](const Vector<vec2>& points) -> int
 // -> int 明確的回傳值指定
 ```
 
+### friend class
