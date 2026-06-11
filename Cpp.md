@@ -855,5 +855,7 @@ auto countAdjacentRepeats = [&](const Vector<vec2>& points) -> int
 //[&] 参照渡し //[=] 値渡し //[count] count だけ値渡し
 // -> int 明確的回傳值指定
 ```
+參考的值需要在 constructor 初始化的時候就被創建
 
 ### friend class
+
